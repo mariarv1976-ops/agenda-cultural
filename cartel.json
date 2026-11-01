@@ -1,90 +1,6 @@
 {
-  "actualizado": "2026-10-20",
+  "actualizado": "2026-11-01",
   "eventos": [
-    {
-      "id": "mubag-gisbert",
-      "inicio": "2026-06-12",
-      "fin": "2026-10-25",
-      "titulo": "«Gisbert (1834-1901)»",
-      "seccion": "exposiciones",
-      "lugar": "MUBAG",
-      "ciudad": "Alicante",
-      "enlace": "https://agendacultural.diputacionalicante.es/event/gisbert-1834-1901/"
-    },
-    {
-      "id": "nau-espacios-compartidos-heras",
-      "inicio": "2026-09-22",
-      "fin": "2026-10-25",
-      "titulo": "«Espacios compartidos. Cultura, pensamiento y resistencia. A Artur Heras, in memoriam»",
-      "seccion": "exposiciones",
-      "lugar": "Centre Cultural La Nau",
-      "ciudad": "Valencia",
-      "enlace": "https://www.uv.es/uvweb/cultura/es/lista-actividad/-espacios-compartidos-div-cultura-pensamiento-resistencia-/br-artur-heras-in-memoriam-/div-1285871673078/Activitat.html?id=1286476180633"
-    },
-    {
-      "id": "sede-de-subditas-a-ciudadanas",
-      "inicio": "2026-10-05",
-      "fin": "2026-10-28",
-      "titulo": "«De súbditas a ciudadanas. España 1965-1995»",
-      "seccion": "exposiciones",
-      "enlace": "https://web.ua.es/es/sedealicante/programa-de-actividades/2026-2027/exposiciones/de-subditas-a-ciudadanas.-espana-1965-1995.html",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante"
-    },
-    {
-      "id": "octubre-vint-anys-fotos",
-      "inicio": "2026-10-16",
-      "fin": "2026-10-30",
-      "titulo": "«Octubre. Vint anys. 200 fotografies»",
-      "seccion": "exposiciones",
-      "etiquetas": [
-        "foto"
-      ],
-      "lugar": "Octubre Centre de Cultura Contemporània",
-      "ciudad": "Valencia",
-      "enlace": "https://octubre.cat/programacio/"
-    },
-    {
-      "id": "vila-pop-art-melus",
-      "inicio": "2026-09-28",
-      "fin": "2026-10-30",
-      "titulo": "«Una història de pop art», de Javier Melús",
-      "seccion": "exposiciones",
-      "lugar": "Espai d'Art Contemporani la Barbera",
-      "ciudad": "Villajoyosa",
-      "enlace": "https://marinabaixadigital.es/art/7017/de-stephen-king-a-mozart-villajoyosa-despliega-cuatro-meses-teatro-musica-cine-y-espectaculos-familiares"
-    },
-    {
-      "id": "ateneo-enderrocart",
-      "inicio": "2026-09-29",
-      "fin": "2026-10-31",
-      "titulo": "«Enderrocart», de Inmaculada José Seguí Sempere",
-      "seccion": "exposiciones",
-      "lugar": "Ateneo Científico, Literario y Artístico de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://agendacultural.diputacionalicante.es/event/exposicion-enderrocart-de-inmaculada-jose-segui-sempere/"
-    },
-    {
-      "id": "cigarreras-juego-pallar",
-      "inicio": "2026-10-03",
-      "fin": "2026-10-31",
-      "titulo": "«El juego del pallar», de Martín López Lam: serigrafías, dibujos y cerámicas",
-      "seccion": "exposiciones",
-      "lugar": "Centro Cultural Las Cigarreras, Caja Cero",
-      "ciudad": "Alicante",
-      "enlace": "https://www.alicante.es/es/agenda/exposicion-juego-del-pallar"
-    },
-    {
-      "id": "svr-20-formas-agua",
-      "inicio": "2026-10-15",
-      "fin": "2026-10-31",
-      "titulo": "«20 formas de agua». Exposición de acuarelas",
-      "seccion": "exposiciones",
-      "precio": "gratis",
-      "lugar": "Sala de Proyectos del Ayuntamiento",
-      "ciudad": "San Vicente del Raspeig",
-      "enlace": "https://www.turismosanvicentedelraspeig.com/en/post/374/-20-forms-of-water-"
-    },
     {
       "id": "palacio-recodos-eda",
       "inicio": "2026-10-05",
@@ -119,6 +35,17 @@
       "ciudad": "Alicante",
       "precio": "gratis",
       "enlace": "https://www.alicante.es/es/contenidos/cultura-barrios-octubre-diciembre-2026"
+    },
+    {
+      "id": "mostra-valencia-2026",
+      "inicio": "2026-11-03",
+      "fin": "2026-11-15",
+      "titulo": "41ª Mostra de València. Cinema del Mediterrani",
+      "seccion": "cine",
+      "lugar": "Cines Babel, La Filmoteca, Palau de la Música y Cines ABC Park",
+      "ciudad": "Valencia",
+      "precio": "2,50€ (reducida 1,50€)",
+      "enlace": "https://www.visitvalencia.com/agenda-valencia/mostra-de-valencia-2026-el-mejor-cine-del-mediterraneo"
     },
     {
       "id": "nau-botanica-domestica",

@@ -1,888 +1,7 @@
 {
-  "actualizado": "2026-10-20",
-  "ventana": "2026-10-20 / 2026-12-20",
+  "actualizado": "2026-11-01",
+  "ventana": "2026-11-01 / 2027-01-01",
   "eventos": [
-    {
-      "id": "ua-mahmud-1020",
-      "fecha": "2026-10-20",
-      "hora": "19:00",
-      "titulo": "«Mahmud y no solo Mahmud», de Puntocero Company. Circo, dentro de Circarte",
-      "seccion": "teatro",
-      "precio": "5€",
-      "lugar": "Paraninfo, Campus de la UA",
-      "ciudad": "San Vicente del Raspeig",
-      "entradas": "venta",
-      "enlace": "https://veu.ua.es/es/noticias/2026/9/programacion-paranimf-de-artes-escenicas-para-el-primer-cuatrimestre-del-curso-2026-2027.html"
-    },
-    {
-      "id": "sede-espla-visiones-1020",
-      "fecha": "2026-10-20",
-      "hora": "20:00",
-      "titulo": "Esplá expandido: «Visiones y versiones de la música de Óscar Esplá», con Sixto Herrero (saxofón) y Jesús Gómez (piano)",
-      "seccion": "musica",
-      "precio": "gratis",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante",
-      "entradas": "libre",
-      "enlace": "https://web.ua.es/es/sedealicante/programa-de-actividades/2026-2027/musica/visiones-y-versiones-de-la-musica-de-oscar-espla.html"
-    },
-    {
-      "id": "fm-literatura-gotica-1020",
-      "fecha": "2026-10-20",
-      "titulo": "Ciclo «La sombra de lo extraño» (literatura gótica): conferencia de Julio Ángel Olivares",
-      "seccion": "charlas",
-      "lugar": "Aula de Cultura de la Fundación Mediterráneo",
-      "ciudad": "Alicante",
-      "enlace": "https://fundacionmediterraneo.es/actividades/"
-    },
-    {
-      "id": "svr-teatro-ibiza-80-1020",
-      "fecha": "2026-10-20",
-      "titulo": "XXXIV Semana del Teatro: «Ibiza 80», de Félix Albo",
-      "seccion": "teatro",
-      "precio": "gratis",
-      "lugar": "Auditorio Municipal",
-      "ciudad": "San Vicente del Raspeig",
-      "entradas": "libre",
-      "enlace": "https://raspeig.es/la-semana-del-teatro-de-san-vicente-crece-con-mas-actuaciones-y-una-programacion-ininterrumpida-del-17-al-25-de-octubre/"
-    },
-    {
-      "id": "sede-salud-economia-1021",
-      "fecha": "2026-10-21",
-      "hora": "19:15",
-      "titulo": "Economía y Sociedad: «Salud y economía», con Beatriz González López-Valcárcel",
-      "seccion": "charlas",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://web.ua.es/es/aula-ciencia-tecnologia/actividades-2026-2027/salud-y-economia.html"
-    },
-    {
-      "id": "sca-janine-jansen-1021",
-      "fecha": "2026-10-21",
-      "hora": "20:00",
-      "titulo": "Sociedad de Conciertos: Janine Jansen (violín) y Denis Kozhukhin (piano)",
-      "seccion": "musica",
-      "lugar": "Teatro Principal de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://sociedadconciertosalicante.com/avance-programacion/"
-    },
-    {
-      "id": "svr-teatro-misery-1021",
-      "fecha": "2026-10-21",
-      "titulo": "XXXIV Semana del Teatro: «Misery», de Saga Producciones, con Carmen Conesa, Marcial Álvarez y Alberto Vázquez",
-      "seccion": "teatro",
-      "precio": "gratis",
-      "lugar": "Auditorio Municipal",
-      "ciudad": "San Vicente del Raspeig",
-      "entradas": "libre",
-      "enlace": "https://raspeig.es/la-semana-del-teatro-de-san-vicente-crece-con-mas-actuaciones-y-una-programacion-ininterrumpida-del-17-al-25-de-octubre/"
-    },
-    {
-      "id": "ua-villena-geoingenieria-1022",
-      "fecha": "2026-10-22",
-      "hora": "17:30",
-      "titulo": "Sede UA de Villena: conferencia «Geoingeniería para combatir el cambio climático» (ciclo Trobades de fe, cultura i ciència)",
-      "seccion": "charlas",
-      "lugar": "CAMV, Cercle Agrícola Mercantil Villenense",
-      "ciudad": "Villena",
-      "enlace": "https://cvnet.cpd.ua.es/AgendaUA/Home/Details/218918?agenda=&idioma=ca"
-    },
-    {
-      "id": "ua-orihuela-velazquez-1022",
-      "fecha": "2026-10-22",
-      "hora": "19:00",
-      "titulo": "«Por la fuerza del arte: el Velázquez de Orihuela a la luz de los estudios técnicos del Museo Nacional del Prado», conferencia de Jaime García-Máiquez",
-      "seccion": "charlas",
-      "lugar": "Biblioteca Pública y Archivo Histórico Fernando de Loazes",
-      "ciudad": "Orihuela",
-      "enlace": "https://cvnet.cpd.ua.es/AgendaUA/Home/Details/218718?agenda=&idioma=ca"
-    },
-    {
-      "id": "arniches-filmo-qui-som-1022",
-      "fecha": "2026-10-22",
-      "hora": "19:30",
-      "titulo": "La Filmoteca: «Qui som», de Salvador Sunyer",
-      "seccion": "cine",
-      "lugar": "Teatre Arniches (La Filmoteca)",
-      "ciudad": "Alicante",
-      "entradas": "venta",
-      "enlace": "https://ivc.gva.es/es/audiovisuales/programacion/alicante-teatro-arniches"
-    },
-    {
-      "id": "sede-vida-digna-barrios-1022",
-      "fecha": "2026-10-22",
-      "hora": "19:30",
-      "titulo": "«Vida digna en los barrios de nuestra ciudad», con José Ramón Navarro Vera y Carmen Sánchez Brufal (ciclo Por una vida digna y solidaria en nuestra ciudad)",
-      "seccion": "charlas",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://web.ua.es/es/sedealicante/boletin-semanal/2026-2027/boletin-quincenal-del-19-al-31-de-octubre-de-2026.html"
-    },
-    {
-      "id": "sede-flamenco-tecnologias-1022",
-      "fecha": "2026-10-22",
-      "hora": "20:00",
-      "titulo": "Mundo y formas del flamenco: «Tecnologías de creación al servicio del flamenco actual», con Cristina López",
-      "seccion": "charlas",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://web.ua.es/es/sedealicante/programa-de-actividades/2026-2027/jornadas-y-ciclos-de-conferencias/mundo-y-formas-del-flamenco-flamenco-en-transformacion-memoria-tecnologia-y-futuro.html"
-    },
-    {
-      "id": "tp-callas-pilar-jurado-1022",
-      "fecha": "2026-10-22",
-      "hora": "20:00",
-      "titulo": "«Callas», por Pilar Jurado",
-      "seccion": "musica",
-      "precio": "desde 12€",
-      "lugar": "Teatro Principal de Alicante",
-      "ciudad": "Alicante",
-      "entradas": "venta",
-      "enlace": "https://www.teatroprincipaldealicante.com/obra/callas-by-pilar-jurado/"
-    },
-    {
-      "id": "svr-teatro-senoras-bingo-1022",
-      "fecha": "2026-10-22",
-      "titulo": "XXXIV Semana del Teatro: «Señoras al bingo», teatro de improvisación de Improvidencia",
-      "seccion": "teatro",
-      "precio": "gratis",
-      "lugar": "Auditorio Municipal",
-      "ciudad": "San Vicente del Raspeig",
-      "entradas": "libre",
-      "enlace": "https://raspeig.es/la-semana-del-teatro-de-san-vicente-crece-con-mas-actuaciones-y-una-programacion-ininterrumpida-del-17-al-25-de-octubre/"
-    },
-    {
-      "id": "ceb-biblioteca-viviente-1023",
-      "fecha": "2026-10-23",
-      "hora": "10:30",
-      "titulo": "«Biblioteca viviente», experiencia vivencial (mayores de 14 años), con inscripción previa",
-      "seccion": "varios",
-      "precio": "gratis",
-      "lugar": "Biblioteca municipal (sede en el folleto de Cultura en Barrios)",
-      "ciudad": "Alicante",
-      "enlace": "https://alicantesociocultura.eventbrite.es"
-    },
-    {
-      "id": "campello-club-lectura-marta-sanz-1023",
-      "fecha": "2026-10-23",
-      "hora": "18:00",
-      "titulo": "Club de lectura: «Los íntimos», con la autora, Marta Sanz (para socios de la biblioteca), con inscripción previa",
-      "seccion": "charlas",
-      "precio": "gratis",
-      "lugar": "Biblioteca Municipal, Sala Ramón Llull",
-      "ciudad": "El Campello",
-      "enlace": "https://www.elcampello.es/index.php?s=agenda"
-    },
-    {
-      "id": "ceb-guitarra-mestiza-1023",
-      "fecha": "2026-10-23",
-      "hora": "18:00",
-      "titulo": "«La guitarra mestiza», Antonino Croce Trío (Escena d'Ací), con inscripción previa",
-      "seccion": "musica",
-      "precio": "gratis",
-      "lugar": "Cultura en Barrios (sede en el folleto)",
-      "ciudad": "Alicante",
-      "enlace": "https://www.alicante.es/es/contenidos/cultura-barrios-octubre-diciembre-2026"
-    },
-    {
-      "id": "sede-documental-desnudas-1023",
-      "fecha": "2026-10-23",
-      "hora": "18:15",
-      "titulo": "Ciclo de Cine, Psicoanálisis y Cultura: documental «Desnudas. Desnudas de prejuicios, vestidas de verdad», de Esmeralda Marugán",
-      "seccion": "cine",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://web.ua.es/es/sedealicante/programa-de-actividades/2026-2027/cine/xx-ciclo-de-cine-psicoanalisis-y-cultura-el-psicoanalisis-entre-sujeto-del-inconsciente-y-sujeto-social.html"
-    },
-    {
-      "id": "cigarreras-ay-campaneras-1023",
-      "fecha": "2026-10-23",
-      "hora": "19:00",
-      "titulo": "«Ay, campaneras», podcast en directo",
-      "seccion": "varios",
-      "lugar": "Centro Cultural Las Cigarreras",
-      "ciudad": "Alicante",
-      "enlace": "https://www.alicante.es/es/agenda/ay-campaneras-podcast-directo"
-    },
-    {
-      "id": "tp-panorama-desde-el-puente-1023",
-      "fecha": "2026-10-23",
-      "hora": "20:00",
-      "titulo": "«Panorama desde el puente», de Arthur Miller",
-      "seccion": "teatro",
-      "precio": "desde 12€",
-      "lugar": "Teatro Principal de Alicante",
-      "ciudad": "Alicante",
-      "entradas": "venta",
-      "enlace": "https://www.teatroprincipaldealicante.com/obra/panorama-desde-el-puente/"
-    },
-    {
-      "id": "cvongd-congreso-ddhh-desastres-1023",
-      "fecha": "2026-10-23",
-      "titulo": "IX Congreso sobre Derechos Humanos: Derechos Humanos, desastres y resiliencia (22 y 23 de octubre)",
-      "seccion": "charlas",
-      "lugar": "Ilustre Colegio de Abogados de Valencia",
-      "ciudad": "Valencia",
-      "enlace": "https://www.cvongd.org/es/agenda/ix-congreso-sobre-derechos-humanos-derechos-humanos-desastres-y-resiliencia/"
-    },
-    {
-      "id": "euterpe-twanguero-1023",
-      "fecha": "2026-10-23",
-      "titulo": "Twanguero",
-      "seccion": "musica",
-      "lugar": "Sala Euterpe",
-      "ciudad": "Sant Joan d'Alacant",
-      "entradas": "venta",
-      "enlace": "https://entradas.salaeuterpe.com/web/?menu=36&pagina=eventos&siteID=salaeuterpe"
-    },
-    {
-      "id": "fm-jorge-juan-astronomia-1023",
-      "fecha": "2026-10-23",
-      "titulo": "Conferencia «Jorge Juan y Santacilia y la astronomía del siglo XVIII», con inscripción previa",
-      "seccion": "charlas",
-      "lugar": "Fundación Mediterráneo en Crevillent",
-      "ciudad": "Crevillent",
-      "enlace": "https://fundacionmediterraneo.es/actividades/"
-    },
-    {
-      "id": "svr-teatro-ser-algo-senor-1023",
-      "fecha": "2026-10-23",
-      "titulo": "XXXIV Semana del Teatro: «Ser algo señor te pido», de Esperanza Candela",
-      "seccion": "teatro",
-      "precio": "gratis",
-      "lugar": "Auditorio Municipal",
-      "ciudad": "San Vicente del Raspeig",
-      "entradas": "libre",
-      "enlace": "https://raspeig.es/la-semana-del-teatro-de-san-vicente-crece-con-mas-actuaciones-y-una-programacion-ininterrumpida-del-17-al-25-de-octubre/"
-    },
-    {
-      "id": "sede-simposio-alacant-terra-valenciana-1024",
-      "fecha": "2026-10-24",
-      "hora": "09:00",
-      "titulo": "Simposio «Alicante tierra valenciana» (en valenciano)",
-      "seccion": "charlas",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://dfc.ua.es/es/programa-definitiu-alacant-terra-valenciana.pdf"
-    },
-    {
-      "id": "campello-circarte-arriba-1024",
-      "fecha": "2026-10-24",
-      "hora": "13:00",
-      "titulo": "Circarte: «Arriba», de José Luis Redondo",
-      "seccion": "teatro",
-      "precio": "gratis",
-      "lugar": "Casa de Cultura, Ágora",
-      "ciudad": "El Campello",
-      "enlace": "https://www.elcampello.es/index.php?s=agenda"
-    },
-    {
-      "id": "campello-circarte-piedra-madera-1024",
-      "fecha": "2026-10-24",
-      "hora": "17:00",
-      "titulo": "Circarte: «La piedra de madera», de EIA",
-      "seccion": "teatro",
-      "precio": "gratis",
-      "lugar": "Casa de Cultura, Ágora",
-      "ciudad": "El Campello",
-      "enlace": "https://www.elcampello.es/index.php?s=agenda"
-    },
-    {
-      "id": "campello-circarte-trastienda-1024",
-      "fecha": "2026-10-24",
-      "hora": "19:00",
-      "titulo": "Circarte: «La trastienda», de La Gata Japonesa",
-      "seccion": "teatro",
-      "precio": "6€",
-      "lugar": "Casa de Cultura, Teatro-Auditorio Pedro Vaello",
-      "ciudad": "El Campello",
-      "entradas": "venta",
-      "enlace": "https://www.elcampello.es/index.php?s=agenda"
-    },
-    {
-      "id": "elche-gt-osce-1024",
-      "fecha": "2026-10-24",
-      "hora": "19:00",
-      "titulo": "Orquestra Simfònica Ciutat d'Elx: «Inspiració infinita» (Rossini, Gianella, García-Tomás, Stravinski)",
-      "seccion": "musica",
-      "precio": "desde 18€",
-      "lugar": "Gran Teatro de Elche",
-      "ciudad": "Elche",
-      "entradas": "venta",
-      "enlace": "https://www.elche.es/wp-content/uploads/2026/06/GT-Sept26-Enero27-VAL-web-1-1.pdf"
-    },
-    {
-      "id": "fm-festival-flamenco-1024",
-      "fecha": "2026-10-24",
-      "hora": "20:00",
-      "titulo": "X Festival Flamenco Mediterráneo: Pedro «El Granaíno», «Granaíno Jondo». Inauguración (el festival sigue hasta el 28 de noviembre)",
-      "seccion": "musica",
-      "precio": "desde 20€",
-      "lugar": "Aula de Cultura de la Fundación Mediterráneo",
-      "ciudad": "Alicante",
-      "entradas": "venta",
-      "enlace": "https://fundacionmediterraneo.es/ciclos-y-festivales/"
-    },
-    {
-      "id": "ua-concierto-chapi-espla-1024",
-      "fecha": "2026-10-24",
-      "hora": "20:00",
-      "titulo": "Concierto homenaje a Ruperto Chapí y Óscar Esplá",
-      "seccion": "musica",
-      "lugar": "Paraninfo de la UA",
-      "ciudad": "San Vicente del Raspeig",
-      "enlace": "https://web.ua.es/es/sedealicante/documentos/programa-de-actividades/2026-2027/concierto-homenaje-a-ruperto-chapi-y-oscar-espla.pdf"
-    },
-    {
-      "id": "tp-dani-mateo-1024",
-      "fecha": "2026-10-24",
-      "hora": "21:00",
-      "titulo": "Dani Mateo: «¿Por qué no te callas?»",
-      "seccion": "varios",
-      "precio": "desde 29€",
-      "lugar": "Teatro Principal de Alicante",
-      "ciudad": "Alicante",
-      "entradas": "venta",
-      "enlace": "https://www.teatroprincipaldealicante.com/obra/dani-mateo/"
-    },
-    {
-      "id": "arniches-afines-marcat-1024",
-      "fecha": "2026-10-24",
-      "titulo": "«Afines», de Marcat Dance. Danza",
-      "seccion": "teatro",
-      "lugar": "Teatre Arniches (Arniches Espai Cultural)",
-      "ciudad": "Alicante",
-      "enlace": "https://ivc.gva.es/es/escena/programacion-escena/teatro-arniches-de-alicante"
-    },
-    {
-      "id": "elche-escorxador-stellium-1024",
-      "fecha": "2026-10-24",
-      "titulo": "«Stellium», de Eyas Dance Project. Danza",
-      "seccion": "teatro",
-      "lugar": "CCC L'Escorxador",
-      "ciudad": "Elche",
-      "enlace": "https://www.revistauala.com/escena/eyas_dance_project_presenta_stellium_en_lescorxador_de_elche-10932.html"
-    },
-    {
-      "id": "euterpe-maria-parrado-1024",
-      "fecha": "2026-10-24",
-      "titulo": "María Parrado",
-      "seccion": "musica",
-      "lugar": "Sala Euterpe",
-      "ciudad": "Sant Joan d'Alacant",
-      "entradas": "venta",
-      "enlace": "https://entradas.salaeuterpe.com/web/?menu=36&pagina=eventos&siteID=salaeuterpe"
-    },
-    {
-      "id": "svr-teatro-mas-vale-pronto-1024",
-      "fecha": "2026-10-24",
-      "titulo": "XXXIV Semana del Teatro: «Más vale pronto», dirigida por Adán Rodríguez",
-      "seccion": "teatro",
-      "precio": "gratis",
-      "lugar": "Auditorio Municipal",
-      "ciudad": "San Vicente del Raspeig",
-      "entradas": "libre",
-      "enlace": "https://raspeig.es/la-semana-del-teatro-de-san-vicente-crece-con-mas-actuaciones-y-una-programacion-ininterrumpida-del-17-al-25-de-octubre/"
-    },
-    {
-      "id": "vila-mirada-kubrick-1024",
-      "fecha": "2026-10-24",
-      "titulo": "Encuentros de Cine de Autor: «La mirada de Kubrick»",
-      "seccion": "cine",
-      "lugar": "Villajoyosa (sala no indicada en la fuente)",
-      "ciudad": "Villajoyosa",
-      "enlace": "https://marinabaixadigital.es/art/7017/de-stephen-king-a-mozart-villajoyosa-despliega-cuatro-meses-teatro-musica-cine-y-espectaculos-familiares"
-    },
-    {
-      "id": "adda-banda-carolinas-1025",
-      "fecha": "2026-10-25",
-      "hora": "10:00",
-      "titulo": "XIII Ciclo Las bandas de la provincia: Agrupación Musical S.C.D. Carolinas",
-      "seccion": "musica",
-      "lugar": "ADDA. Auditorio de la Diputación de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://addaalicante.es/concierto/xiii-ciclo-las-bandas-de-la-provincia-en-el-adda-agrupacion-musical-s-c-d-carolinas/"
-    },
-    {
-      "id": "museo-aguas-boletus-1025",
-      "fecha": "2026-10-25",
-      "hora": "12:00",
-      "titulo": "Boletus en concierto (indie pop-rock)",
-      "seccion": "musica",
-      "precio": "gratis",
-      "lugar": "Museo de Aguas de Alicante (Pozos de Garrigós)",
-      "ciudad": "Alicante",
-      "entradas": "libre",
-      "enlace": "https://cvnet.cpd.ua.es/AgendaUA/Home/Details/218542?agenda=&idioma=ca"
-    },
-    {
-      "id": "adda-banda-la-paz-1025",
-      "fecha": "2026-10-25",
-      "hora": "13:00",
-      "titulo": "XIII Ciclo Las bandas de la provincia: Sociedad Musical La Paz de Sant Joan d’Alacant",
-      "seccion": "musica",
-      "lugar": "ADDA. Auditorio de la Diputación de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://addaalicante.es/concierto/xiii-ciclo-las-bandas-de-la-provincia-en-el-adda-sociedad-musical-la-paz-sant-joan-dalacant/"
-    },
-    {
-      "id": "campello-la-prudencia-1025",
-      "fecha": "2026-10-25",
-      "hora": "19:00",
-      "titulo": "«La prudencia», de Sensaciones",
-      "seccion": "teatro",
-      "precio": "gratis",
-      "lugar": "Casa de Cultura, Teatro-Auditorio Pedro Vaello",
-      "ciudad": "El Campello",
-      "enlace": "https://www.elcampello.es/index.php?s=agenda"
-    },
-    {
-      "id": "elche-fm-ana-alcaide-1025",
-      "fecha": "2026-10-25",
-      "hora": "19:00",
-      "titulo": "Festival Medieval d'Elx: Ana Alcaide, «Essentia»",
-      "seccion": "musica",
-      "precio": "5€",
-      "lugar": "Gran Teatro de Elche",
-      "ciudad": "Elche",
-      "entradas": "venta",
-      "enlace": "https://festivalmedieval.com/programacion/"
-    },
-    {
-      "id": "tp-circarte-1025",
-      "fecha": "2026-10-25",
-      "hora": "19:00",
-      "titulo": "17º Festival de circo: Gran Gala de Circo Circarte",
-      "seccion": "varios",
-      "precio": "desde 10€",
-      "lugar": "Teatro Principal de Alicante",
-      "ciudad": "Alicante",
-      "entradas": "venta",
-      "enlace": "https://www.teatroprincipaldealicante.com/obra/gran-gala-de-circo-circarte/"
-    },
-    {
-      "id": "alcoi-flauta-magica-1025",
-      "fecha": "2026-10-25",
-      "titulo": "«La flauta mágica», de Mozart",
-      "seccion": "musica",
-      "lugar": "Teatre Calderón",
-      "ciudad": "Alcoy",
-      "enlace": "https://www.revistauala.com/escena/la_apera_de_la_flauta_magica_llega_al_teatre_calderan_dalcoi-10931.html"
-    },
-    {
-      "id": "cvongd-concierto-entreculturas-1025",
-      "fecha": "2026-10-25",
-      "titulo": "Concierto solidario de la Orquesta Solidaria Camp de Morvedre, con Entreculturas",
-      "seccion": "musica",
-      "lugar": "Centro Arrupe - Jesuitas Valencia",
-      "ciudad": "Valencia",
-      "enlace": "https://www.cvongd.org/es/agenda/concierto-solidario-orquesta-solidaria-camp-de-morvedre-entreculturas/"
-    },
-    {
-      "id": "euterpe-homenaje-silvio-1025",
-      "fecha": "2026-10-25",
-      "titulo": "Homenaje a Silvio Rodríguez, por la Asociación Murcia Canción de Autor y la Asociación de Cantautores de Alicante",
-      "seccion": "musica",
-      "lugar": "Sala Euterpe",
-      "ciudad": "Sant Joan d'Alacant",
-      "entradas": "venta",
-      "enlace": "https://entradas.salaeuterpe.com/web/?menu=36&pagina=eventos&siteID=salaeuterpe"
-    },
-    {
-      "id": "svr-teatro-saltar-armario-1025",
-      "fecha": "2026-10-25",
-      "titulo": "XXXIV Semana del Teatro: «Saltar del armario», de Teatro Raspeig",
-      "seccion": "teatro",
-      "precio": "gratis",
-      "lugar": "Auditorio Municipal",
-      "ciudad": "San Vicente del Raspeig",
-      "entradas": "libre",
-      "enlace": "https://raspeig.es/la-semana-del-teatro-de-san-vicente-crece-con-mas-actuaciones-y-una-programacion-ininterrumpida-del-17-al-25-de-octubre/"
-    },
-    {
-      "id": "vila-mara-aranda-1025",
-      "fecha": "2026-10-25",
-      "titulo": "Mara Aranda: «Trobairitz»",
-      "seccion": "musica",
-      "lugar": "Teatre Auditori la Vila Joiosa",
-      "ciudad": "Villajoyosa",
-      "entradas": "venta",
-      "enlace": "https://marinabaixadigital.es/art/7017/de-stephen-king-a-mozart-villajoyosa-despliega-cuatro-meses-teatro-musica-cine-y-espectaculos-familiares"
-    },
-    {
-      "id": "tp-gala-estruch-1026",
-      "fecha": "2026-10-26",
-      "hora": "19:00",
-      "titulo": "X Gala Premios de Temporada José Estruch",
-      "seccion": "varios",
-      "precio": "gratis",
-      "lugar": "Teatro Principal de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://www.teatroprincipaldealicante.com/obra/x-gala-premis-de-temporada-jose-estruch-2026/"
-    },
-    {
-      "id": "sede-mision-hera-1026",
-      "fecha": "2026-10-26",
-      "hora": "19:30",
-      "titulo": "Jornadas «Misión espacial HERA: llegando a Didymos», con Andrea Pellacani (ESA), Laura Parro y Adriano Campo Bagatin",
-      "seccion": "charlas",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://web.ua.es/es/sedealicante/programa-de-actividades/2026-2027/jornadas-y-ciclos-de-conferencias/mision-espacial-hera-llegando-a-didymos.html"
-    },
-    {
-      "id": "adda-cielo-y-tierra-1026",
-      "fecha": "2026-10-26",
-      "hora": "20:00",
-      "titulo": "«Cielo y Tierra»",
-      "seccion": "musica",
-      "lugar": "ADDA. Auditorio de la Diputación de Alicante",
-      "ciudad": "Alicante",
-      "entradas": "venta",
-      "enlace": "https://addaalicante.es/concierto/cielo-y-tierra/"
-    },
-    {
-      "id": "sede-educacion-memoria-1027",
-      "fecha": "2026-10-27",
-      "hora": "19:15",
-      "titulo": "Charla «Educación y memoria. Por una formación del profesorado para una educación basada en los Derechos Humanos y por la libertad de cátedra» (Comisión Cívica para la Recuperación de la Memoria Histórica)",
-      "seccion": "charlas",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://web.ua.es/es/sedealicante/documentos/programa-de-actividades/2026-2027/educacion-y-memoria.pdf"
-    },
-    {
-      "id": "sede-trashumantes-1027",
-      "fecha": "2026-10-27",
-      "hora": "19:15",
-      "titulo": "Jornadas L'Assagador: documental «Trashumantes, Suso & Eliseo», de Tato Moreno",
-      "seccion": "cine",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://web.ua.es/es/sedealicante/documentos/programa-de-actividades/2026-2027/transhumantes-suso-eliseo.pdf"
-    },
-    {
-      "id": "sede-fogueres-1935-1027",
-      "fecha": "2026-10-27",
-      "hora": "19:45",
-      "titulo": "Camino del centenario: «Fogueres 1935 y 1936. Les fogueres en auge en un país en declive», con Armando Parodi",
-      "seccion": "charlas",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://web.ua.es/es/sedealicante/programa-de-actividades/2025-2026/jornadas-y-ciclos-de-conferencias/camino-del-centenario-1928-2028.html"
-    },
-    {
-      "id": "tp-flauta-magica-1027",
-      "fecha": "2026-10-27",
-      "hora": "20:00",
-      "titulo": "«La flauta mágica», de W. A. Mozart",
-      "seccion": "musica",
-      "precio": "desde 26€",
-      "lugar": "Teatro Principal de Alicante",
-      "ciudad": "Alicante",
-      "entradas": "venta",
-      "enlace": "https://www.teatroprincipaldealicante.com/obra/la-flauta-magica/"
-    },
-    {
-      "id": "fm-arquitectura-poder-1027",
-      "fecha": "2026-10-27",
-      "titulo": "Conferencia «Arquitectura del poder y memoria: de las pirámides al faro de Alejandría», con Fernando Prados Martínez",
-      "seccion": "charlas",
-      "lugar": "Aula de Cultura de la Fundación Mediterráneo",
-      "ciudad": "Alicante",
-      "enlace": "https://fundacionmediterraneo.es/actividades/"
-    },
-    {
-      "id": "ua-cemab-lefere-borges-1028",
-      "fecha": "2026-10-28",
-      "hora": "17:30",
-      "titulo": "CeMaB: «Borges y Franco Maria Ricci: una colaboración muy fecunda», conferencia de Robin Lefere",
-      "seccion": "charlas",
-      "lugar": "CeMaB, Universidad de Alicante",
-      "ciudad": "San Vicente del Raspeig",
-      "enlace": "https://www.infobae.com/america/agencias/2026/09/28/el-cemab-de-la-ua-programa-una-veintena-de-actividades-sobre-literatura-iberoamericana-hasta-enero/"
-    },
-    {
-      "id": "sede-educacion-villar-1028",
-      "fecha": "2026-10-28",
-      "hora": "19:00",
-      "titulo": "Economía y Sociedad: «Educación. Lo que hemos estudiado y lo que hemos aprendido», con Antonio Villar",
-      "seccion": "charlas",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://web.ua.es/es/aula-ciencia-tecnologia/actividades-2026-2027/educacion.-lo-que-hemos-estudiado-y-lo-que-hemos-aprendido.html"
-    },
-    {
-      "id": "ua-elda-veinte-pasos-fama-1028",
-      "fecha": "2026-10-28",
-      "hora": "19:00",
-      "titulo": "Documental «A veinte pasos de la fama», de Morgan Neville (ciclo de cine Idella, raíces & blues, Sede UA de Elda)",
-      "seccion": "cine",
-      "lugar": "Fundació Paurides",
-      "ciudad": "Elda",
-      "enlace": "https://cvnet.cpd.ua.es/AgendaUA/Home/Details/218758?agenda=&idioma=ca"
-    },
-    {
-      "id": "ua-lana-osa-mujika-1028",
-      "fecha": "2026-10-28",
-      "hora": "19:00",
-      "titulo": "«LANA», de Osa + Mujika. Danza",
-      "seccion": "teatro",
-      "precio": "10€",
-      "lugar": "Paraninfo, Campus de la UA",
-      "ciudad": "San Vicente del Raspeig",
-      "entradas": "venta",
-      "enlace": "https://veu.ua.es/es/noticias/2026/9/programacion-paranimf-de-artes-escenicas-para-el-primer-cuatrimestre-del-curso-2026-2027.html"
-    },
-    {
-      "id": "sede-fragata-cinta-1028",
-      "fecha": "2026-10-28",
-      "hora": "19:15",
-      "titulo": "Presentación del libro «La fragata Nuestra Señora de la Cinta», de Carlos Vicuña Montalbán",
-      "seccion": "charlas",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://web.ua.es/es/sedealicante/documentos/programa-de-actividades/2026-2027/la-fragata-nuestra-senora-de-la-cinta.pdf"
-    },
-    {
-      "id": "ua-villena-sahara-1029",
-      "fecha": "2026-10-29",
-      "hora": "17:30",
-      "titulo": "Sede UA de Villena: «Sáhara Occidental: la última colonia», con Felipe Briones, Ángela Carrillo y Lehbib Ali Salem, delegado saharaui en Alicante",
-      "seccion": "charlas",
-      "lugar": "CAMV, Cercle Agrícola Mercantil Villenense",
-      "ciudad": "Villena",
-      "enlace": "https://cvnet.cpd.ua.es/AgendaUA/Home/Details/218919?agenda=&idioma=ca"
-    },
-    {
-      "id": "ceb-isla-flores-amarillas-1029",
-      "fecha": "2026-10-29",
-      "hora": "19:00",
-      "titulo": "Coloquio «Más claro agua»: «La isla de las flores amarillas», con Joaquín Hernández, con inscripción previa",
-      "seccion": "charlas",
-      "precio": "gratis",
-      "lugar": "Museo de Aguas de Alicante (Pozos de Garrigós)",
-      "ciudad": "Alicante",
-      "enlace": "https://www.alicante.es/es/contenidos/cultura-barrios-octubre-diciembre-2026"
-    },
-    {
-      "id": "sede-centenario-rabal-1029",
-      "fecha": "2026-10-29",
-      "hora": "19:30",
-      "titulo": "Inauguración de la exposición «Centenario Francisco Rabal» y conferencia de Benito Rabal",
-      "seccion": "charlas",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://web.ua.es/es/sedealicante/programa-de-actividades/2026-2027/exposiciones/centenario-francisco-rabal.html"
-    },
-    {
-      "id": "sede-flamenco-folclore-1029",
-      "fecha": "2026-10-29",
-      "hora": "20:00",
-      "titulo": "Mundo y formas del flamenco: «Una biología musical: huellas del folclore en el flamenco», con Bernat Jiménez de Cisneros",
-      "seccion": "charlas",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://web.ua.es/es/sedealicante/programa-de-actividades/2026-2027/jornadas-y-ciclos-de-conferencias/mundo-y-formas-del-flamenco-flamenco-en-transformacion-memoria-tecnologia-y-futuro.html"
-    },
-    {
-      "id": "tp-sheryl-youngblood-1029",
-      "fecha": "2026-10-29",
-      "hora": "20:00",
-      "titulo": "Sheryl Youngblood Blues Band: «A Meeting with the Blues»",
-      "seccion": "musica",
-      "precio": "desde 15€",
-      "lugar": "Teatro Principal de Alicante",
-      "ciudad": "Alicante",
-      "entradas": "venta",
-      "enlace": "https://www.teatroprincipaldealicante.com/obra/sheryl-youngblood-blues-band/"
-    },
-    {
-      "id": "elche-fm-rey-se-muere-1029",
-      "fecha": "2026-10-29",
-      "hora": "20:30",
-      "titulo": "Festival Medieval d'Elx: «El rey se muere», de Atalaya - TNT",
-      "seccion": "teatro",
-      "precio": "5€",
-      "lugar": "Gran Teatro de Elche",
-      "ciudad": "Elche",
-      "entradas": "venta",
-      "enlace": "https://festivalmedieval.com/programacion/"
-    },
-    {
-      "id": "cigarreras-ensolab-1029",
-      "fecha": "2026-10-29",
-      "titulo": "ENSOlab, X edición: diez años de producción y música electrónica (29 al 31 de octubre)",
-      "seccion": "musica",
-      "lugar": "Centro Cultural Las Cigarreras",
-      "ciudad": "Alicante",
-      "enlace": "https://www.alicante.es/es/agenda/ensolab-x-edicion-celebra-diez-anos-produccion-y-musica-electronica"
-    },
-    {
-      "id": "euterpe-penultimo-suspiro-1029",
-      "fecha": "2026-10-29",
-      "titulo": "Penúltimo Suspiro",
-      "seccion": "musica",
-      "lugar": "Sala Euterpe",
-      "ciudad": "Sant Joan d'Alacant",
-      "entradas": "venta",
-      "enlace": "https://entradas.salaeuterpe.com/web/?menu=36&pagina=eventos&siteID=salaeuterpe"
-    },
-    {
-      "id": "octubre-pen-memoria-terra-1030",
-      "fecha": "2026-10-30",
-      "hora": "18:30",
-      "titulo": "PEN Català: mesa redonda «La memòria i la terra»",
-      "seccion": "charlas",
-      "lugar": "Octubre Centre de Cultura Contemporània",
-      "ciudad": "Valencia",
-      "enlace": "https://octubre.cat/programacio/"
-    },
-    {
-      "id": "sede-50-anos-sin-espla-1030",
-      "fecha": "2026-10-30",
-      "hora": "19:00",
-      "titulo": "Conferencia-concierto «50 años sin Óscar Esplá, para piano y electrónica», con Héctor J. Hurtado y Jorge Burillo Ferrer",
-      "seccion": "musica",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://web.ua.es/es/sedealicante/programa-de-actividades/2026-2027/musica/conferencia-concierto-50-anos-sin-oscar-espla.html"
-    },
-    {
-      "id": "adda-enigma-siglo-xxi-1030",
-      "fecha": "2026-10-30",
-      "hora": "20:00",
-      "titulo": "«Enigma del Siglo XXI». ADDA·Simfònica Alicante, Josep Vicent y Javier Eguillor (Festival Contemporáneo)",
-      "seccion": "musica",
-      "lugar": "ADDA. Auditorio de la Diputación de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://addaalicante.es/concierto/adda%c2%b7simfonica-alicante-josep-vicent-javier-eguillor-enigma-del-siglo-xxi/"
-    },
-    {
-      "id": "sede-flamenco-palmas-1030",
-      "fecha": "2026-10-30",
-      "hora": "20:00",
-      "titulo": "Mundo y formas del flamenco: taller «La sazón del flamenco: el ingenioso lenguaje de las palmas», con Bernat Jiménez de Cisneros",
-      "seccion": "charlas",
-      "lugar": "Sede Universitaria Ciudad de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://web.ua.es/es/sedealicante/programa-de-actividades/2026-2027/jornadas-y-ciclos-de-conferencias/mundo-y-formas-del-flamenco-flamenco-en-transformacion-memoria-tecnologia-y-futuro.html"
-    },
-    {
-      "id": "tp-comicas-1030",
-      "fecha": "2026-10-30",
-      "hora": "20:30",
-      "titulo": "«Cómicas»: Martita de Graná, Patricia Espejo y Antonia Triviño",
-      "seccion": "varios",
-      "precio": "desde 20€",
-      "lugar": "Teatro Principal de Alicante",
-      "ciudad": "Alicante",
-      "entradas": "venta",
-      "enlace": "https://www.teatroprincipaldealicante.com/obra/comicas/"
-    },
-    {
-      "id": "elche-fm-blanca-paloma-1030",
-      "fecha": "2026-10-30",
-      "hora": "21:00",
-      "titulo": "Festival Medieval d'Elx: Blanca Paloma, «Trenza mía»",
-      "seccion": "musica",
-      "precio": "16€",
-      "lugar": "Gran Teatro de Elche",
-      "ciudad": "Elche",
-      "entradas": "venta",
-      "enlace": "https://festivalmedieval.com/programacion/"
-    },
-    {
-      "id": "elche-fm-misteri-ensayo-1030",
-      "fecha": "2026-10-30",
-      "hora": "21:30",
-      "titulo": "Representaciones extraordinarias del Misteri d'Elx: ensayo general (La Vespra y La Festa)",
-      "seccion": "teatro",
-      "lugar": "Basílica de Santa María",
-      "ciudad": "Elche",
-      "enlace": "https://festivalmedieval.com/programacion/"
-    },
-    {
-      "id": "arniches-goya-pinturas-negras-1030",
-      "fecha": "2026-10-30",
-      "titulo": "«Goya, pinturas negras», de Bambalina Teatre Practicable. Títeres, objetos y música en directo",
-      "seccion": "teatro",
-      "lugar": "Teatre Arniches (Arniches Espai Cultural)",
-      "ciudad": "Alicante",
-      "enlace": "https://ivc.gva.es/es/escena/programacion-escena/teatro-arniches-de-alicante"
-    },
-    {
-      "id": "euterpe-pez-mago-1030",
-      "fecha": "2026-10-30",
-      "titulo": "Pez Mago",
-      "seccion": "musica",
-      "lugar": "Sala Euterpe",
-      "ciudad": "Sant Joan d'Alacant",
-      "entradas": "venta",
-      "enlace": "https://entradas.salaeuterpe.com/web/?menu=36&pagina=eventos&siteID=salaeuterpe"
-    },
-    {
-      "id": "fm-literatura-gotica-1030",
-      "fecha": "2026-10-30",
-      "titulo": "Ciclo «La sombra de lo extraño» (literatura gótica): conferencia de Alberto Martínez, de Noviembre Nocturno",
-      "seccion": "charlas",
-      "lugar": "Aula de Cultura de la Fundación Mediterráneo",
-      "ciudad": "Alicante",
-      "enlace": "https://fundacionmediterraneo.es/actividades/"
-    },
-    {
-      "id": "tp-rey-pasmado-1031",
-      "fecha": "2026-10-31",
-      "hora": "19:00",
-      "titulo": "«Crónica del rey pasmado», de Gonzalo Torrente Ballester",
-      "seccion": "teatro",
-      "precio": "desde 12€",
-      "lugar": "Teatro Principal de Alicante",
-      "ciudad": "Alicante",
-      "entradas": "venta",
-      "enlace": "https://www.teatroprincipaldealicante.com/obra/cronica-del-rey-pasmado/"
-    },
-    {
-      "id": "adda-orfeones-1031",
-      "fecha": "2026-10-31",
-      "hora": "20:00",
-      "titulo": "125 aniversario del Orfeón Alicante: encuentro de orfeones",
-      "seccion": "musica",
-      "lugar": "ADDA. Auditorio de la Diputación de Alicante",
-      "ciudad": "Alicante",
-      "enlace": "https://addaalicante.es/programacion/mes/2026-10/"
-    },
-    {
-      "id": "elche-fm-rey-farandula-1031",
-      "fecha": "2026-10-31",
-      "hora": "20:30",
-      "titulo": "Festival Medieval d'Elx: «El rey de la farándula», con Ángel Ruiz",
-      "seccion": "teatro",
-      "precio": "5€",
-      "lugar": "Gran Teatro de Elche",
-      "ciudad": "Elche",
-      "entradas": "venta",
-      "enlace": "https://festivalmedieval.com/programacion/"
-    },
-    {
-      "id": "elche-fm-misteri-1031",
-      "fecha": "2026-10-31",
-      "titulo": "Representaciones extraordinarias del Misteri d'Elx",
-      "seccion": "teatro",
-      "lugar": "Basílica de Santa María",
-      "ciudad": "Elche",
-      "enlace": "https://festivalmedieval.com/programacion/"
-    },
-    {
-      "id": "euterpe-pasapogas-1031",
-      "fecha": "2026-10-31",
-      "titulo": "Pasapogas Hammond Quartet",
-      "seccion": "musica",
-      "lugar": "Sala Euterpe",
-      "ciudad": "Sant Joan d'Alacant",
-      "entradas": "venta",
-      "enlace": "https://entradas.salaeuterpe.com/web/?menu=36&pagina=eventos&siteID=salaeuterpe"
-    },
     {
       "id": "tp-don-juan-tenorio-1101",
       "fecha": "2026-11-01",
@@ -1070,6 +189,17 @@
       "enlace": "https://festivalmedieval.com/programacion/"
     },
     {
+      "id": "mutesac-empaque-1106",
+      "fecha": "2026-11-06",
+      "hora": "19:00",
+      "titulo": "«Empaque», de Germán J. López Galván, Ana Donoso Mora y Raúl Cantizano. XXXIV Muestra de Teatro Español de Autores Contemporáneos",
+      "seccion": "teatro",
+      "lugar": "Jardín Vertical, Centro Cultural Las Cigarreras",
+      "ciudad": "Alicante",
+      "precio": "gratis",
+      "enlace": "https://www.muestrateatro.com/programacion"
+    },
+    {
       "id": "adda-genesis-1106",
       "fecha": "2026-11-06",
       "hora": "20:00",
@@ -1103,6 +233,18 @@
       "ciudad": "Alicante",
       "entradas": "venta",
       "enlace": "https://www.teatroprincipaldealicante.com/obra/david-suarez/"
+    },
+    {
+      "id": "mutesac-bomba-cocina-1106",
+      "fecha": "2026-11-06",
+      "hora": "21:30",
+      "titulo": "«Cómo hacer una bomba en la cocina de tu mamá», de Ruth Rubio. XXXIV Muestra de Teatro Español de Autores Contemporáneos",
+      "seccion": "teatro",
+      "lugar": "Teatre Arniches",
+      "ciudad": "Alicante",
+      "precio": "15€",
+      "entradas": "venta",
+      "enlace": "https://www.muestrateatro.com/programacion"
     },
     {
       "id": "euterpe-carlos-vudu-y-el-clan-ju-1106",
@@ -1173,6 +315,30 @@
       "enlace": "https://www.teatroprincipaldealicante.com/obra/el-hijo-de-la-comica/"
     },
     {
+      "id": "mutesac-viva-1107",
+      "fecha": "2026-11-07",
+      "hora": "19:00",
+      "titulo": "«Viva!», de Daniel Olmos y Lisa Peyron. XXXIV Muestra de Teatro Español de Autores Contemporáneos",
+      "seccion": "teatro",
+      "lugar": "Caja Negra, Centro Cultural Las Cigarreras",
+      "ciudad": "Alicante",
+      "precio": "15€",
+      "entradas": "venta",
+      "enlace": "https://www.muestrateatro.com/programacion"
+    },
+    {
+      "id": "mutesac-la-protagonista-1107",
+      "fecha": "2026-11-07",
+      "hora": "21:30",
+      "titulo": "«La protagonista», de Mélanie Werder. XXXIV Muestra de Teatro Español de Autores Contemporáneos",
+      "seccion": "teatro",
+      "lugar": "Teatre Arniches",
+      "ciudad": "Alicante",
+      "precio": "15€",
+      "entradas": "venta",
+      "enlace": "https://www.muestrateatro.com/programacion"
+    },
+    {
       "id": "euterpe-alpargata-1107",
       "fecha": "2026-11-07",
       "titulo": "Alpargata",
@@ -1216,6 +382,18 @@
       "enlace": "https://marinabaixadigital.es/art/7017/de-stephen-king-a-mozart-villajoyosa-despliega-cuatro-meses-teatro-musica-cine-y-espectaculos-familiares"
     },
     {
+      "id": "mutesac-tres-noches-itaca-1108",
+      "fecha": "2026-11-08",
+      "hora": "19:00",
+      "titulo": "«Tres noches en Ítaca», de Alberto Conejero. XXXIV Muestra de Teatro Español de Autores Contemporáneos",
+      "seccion": "teatro",
+      "lugar": "Aula de Cultura Fundación Mediterráneo",
+      "ciudad": "Alicante",
+      "precio": "15€",
+      "entradas": "venta",
+      "enlace": "https://www.muestrateatro.com/programacion"
+    },
+    {
       "id": "euterpe-bajo-79-1108",
       "fecha": "2026-11-08",
       "titulo": "Bajo 79 (Circuit CàntER)",
@@ -1249,6 +427,54 @@
       "enlace": "https://veu.ua.es/es/noticias/2026/9/programacion-paranimf-de-artes-escenicas-para-el-primer-cuatrimestre-del-curso-2026-2027.html"
     },
     {
+      "id": "mutesac-diseccion-bondad-1109",
+      "fecha": "2026-11-09",
+      "hora": "21:30",
+      "titulo": "«Disección de la bondad en tres actos», de Diego Lorca (Titzina Teatro). XXXIV Muestra de Teatro Español de Autores Contemporáneos",
+      "seccion": "teatro",
+      "lugar": "Teatre Arniches",
+      "ciudad": "Alicante",
+      "precio": "15€",
+      "entradas": "venta",
+      "enlace": "https://www.muestrateatro.com/programacion"
+    },
+    {
+      "id": "mutesac-no-diva-1110",
+      "fecha": "2026-11-10",
+      "hora": "19:00",
+      "titulo": "«No-diva», de Marta Estal. XXXIV Muestra de Teatro Español de Autores Contemporáneos",
+      "seccion": "teatro",
+      "lugar": "Caja Negra, Centro Cultural Las Cigarreras",
+      "ciudad": "Alicante",
+      "precio": "15€",
+      "entradas": "venta",
+      "enlace": "https://www.muestrateatro.com/programacion"
+    },
+    {
+      "id": "mutesac-ictus-1110",
+      "fecha": "2026-11-10",
+      "hora": "21:30",
+      "titulo": "«Ictus (anatomía de \"A derradeira leición\" de Castelao)», de Xron. XXXIV Muestra de Teatro Español de Autores Contemporáneos",
+      "seccion": "teatro",
+      "lugar": "Teatre Arniches",
+      "ciudad": "Alicante",
+      "precio": "15€",
+      "entradas": "venta",
+      "enlace": "https://www.muestrateatro.com/programacion"
+    },
+    {
+      "id": "mutesac-nueva-era-1111",
+      "fecha": "2026-11-11",
+      "hora": "19:00",
+      "titulo": "«La nueva era», de Marie Delgado. XXXIV Muestra de Teatro Español de Autores Contemporáneos",
+      "seccion": "teatro",
+      "lugar": "Caja Negra, Centro Cultural Las Cigarreras",
+      "ciudad": "Alicante",
+      "precio": "15€",
+      "entradas": "venta",
+      "enlace": "https://www.muestrateatro.com/programacion"
+    },
+    {
       "id": "tp-julio-iglesias-experience-1111",
       "fecha": "2026-11-11",
       "hora": "20:00",
@@ -1259,6 +485,18 @@
       "ciudad": "Alicante",
       "entradas": "venta",
       "enlace": "https://www.teatroprincipaldealicante.com/obra/julio-iglesias-experience-por-julio-iglesias-jr/"
+    },
+    {
+      "id": "mutesac-tinc-un-bosc-1112",
+      "fecha": "2026-11-12",
+      "hora": "19:00",
+      "titulo": "«Tinc un bosc al cervell», de Guadalupe Sáez (Sala Beckett). XXXIV Muestra de Teatro Español de Autores Contemporáneos",
+      "seccion": "teatro",
+      "lugar": "Teatre Arniches",
+      "ciudad": "Alicante",
+      "precio": "15€",
+      "entradas": "venta",
+      "enlace": "https://www.muestrateatro.com/programacion"
     },
     {
       "id": "elche-gt-dani-fez-1112",
@@ -1281,6 +519,18 @@
       "lugar": "Sede Universitaria Ciudad de Alicante",
       "ciudad": "Alicante",
       "enlace": "https://web.ua.es/es/sedealicante/programa-de-actividades/2026-2027/jornadas-y-ciclos-de-conferencias/mundo-y-formas-del-flamenco-flamenco-en-transformacion-memoria-tecnologia-y-futuro.html"
+    },
+    {
+      "id": "mutesac-muro-de-piedra-1112",
+      "fecha": "2026-11-12",
+      "hora": "21:30",
+      "titulo": "«Muro de piedra», de Markel Hernández. XXXIV Muestra de Teatro Español de Autores Contemporáneos",
+      "seccion": "teatro",
+      "lugar": "Caja Negra, Centro Cultural Las Cigarreras",
+      "ciudad": "Alicante",
+      "precio": "15€",
+      "entradas": "venta",
+      "enlace": "https://www.muestrateatro.com/programacion"
     },
     {
       "id": "elche-escorxador-achmed-1112",
@@ -1312,6 +562,17 @@
       "lugar": "Cultura en Barrios (sede en el folleto)",
       "ciudad": "Alicante",
       "enlace": "https://www.alicante.es/es/contenidos/cultura-barrios-octubre-diciembre-2026"
+    },
+    {
+      "id": "mutesac-desaparecer-1113",
+      "fecha": "2026-11-13",
+      "hora": "19:00",
+      "titulo": "«Desaparecer para siempre, por completo y sin dejar rastro», de Aitana Merino. Estreno absoluto. XXXIV Muestra de Teatro Español de Autores Contemporáneos",
+      "seccion": "teatro",
+      "lugar": "Hall de la Casa de la Música, Centro Cultural Las Cigarreras",
+      "ciudad": "Alicante",
+      "precio": "gratis",
+      "enlace": "https://www.muestrateatro.com/programacion"
     },
     {
       "id": "adda-dia-guitarra-canizares-1113",
@@ -1348,6 +609,18 @@
       "enlace": "https://www.teatroprincipaldealicante.com/obra/vaquero/"
     },
     {
+      "id": "mutesac-medea-ghosting-1113",
+      "fecha": "2026-11-13",
+      "hora": "21:30",
+      "titulo": "«Medea (historia de un ghosting)», de Borja López Collado. XXXIV Muestra de Teatro Español de Autores Contemporáneos",
+      "seccion": "teatro",
+      "lugar": "Teatre Arniches",
+      "ciudad": "Alicante",
+      "precio": "15€",
+      "entradas": "venta",
+      "enlace": "https://www.muestrateatro.com/programacion"
+    },
+    {
       "id": "euterpe-koskoja-1113",
       "fecha": "2026-11-13",
       "titulo": "Koskoja",
@@ -1356,6 +629,17 @@
       "ciudad": "Sant Joan d'Alacant",
       "entradas": "venta",
       "enlace": "https://entradas.salaeuterpe.com/web/?menu=36&pagina=eventos&siteID=salaeuterpe"
+    },
+    {
+      "id": "mutesac-drama-taxi-1114",
+      "fecha": "2026-11-14",
+      "hora": "11:00",
+      "titulo": "«Drama-taxi», teatro de calle de Josi Alvarado y Yoska Lázaro. Pases de 11:00 a 13:30 el 14 y el 15 de noviembre. Estreno absoluto. XXXIV Muestra de Teatro Español de Autores Contemporáneos",
+      "seccion": "teatro",
+      "lugar": "Mercado Central",
+      "ciudad": "Alicante",
+      "precio": "gratis",
+      "enlace": "https://www.muestrateatro.com/programacion"
     },
     {
       "id": "adda-cum-laude-guitarra-1114",
@@ -1454,6 +738,29 @@
       "enlace": "https://addaalicante.es/concierto/xiii-ciclo-las-bandas-de-la-provincia-en-el-adda-centro-instructivo-musical-de-onil/"
     },
     {
+      "id": "mutesac-la-fe-1115",
+      "fecha": "2026-11-15",
+      "hora": "19:00",
+      "titulo": "«La fe (una historia de hermanas)», de Arantxa Cortés. XXXIV Muestra de Teatro Español de Autores Contemporáneos",
+      "seccion": "teatro",
+      "lugar": "Teatre Arniches",
+      "ciudad": "Alicante",
+      "precio": "15€",
+      "entradas": "venta",
+      "enlace": "https://www.muestrateatro.com/programacion"
+    },
+    {
+      "id": "maca-museos-igualdad-ia-1116",
+      "fecha": "2026-11-16",
+      "hora": "18:00",
+      "titulo": "«Los museos y la Igualdad: retos de la inteligencia artificial», jornada de Colectiva Femias y la Red de Museos por la Igualdad, con inscripción previa",
+      "seccion": "charlas",
+      "lugar": "Salón de actos del MACA",
+      "ciudad": "Alicante",
+      "precio": "gratis",
+      "enlace": "https://maca-alicante.es/actividades/los-museos-y-la-igualdad-retos-de-la-inteligencia-artificial"
+    },
+    {
       "id": "sede-cine-rey-comedia-1116",
       "fecha": "2026-11-16",
       "hora": "18:30",
@@ -1474,6 +781,17 @@
       "lugar": "Sede Universitaria Ciudad de Alicante",
       "ciudad": "Alicante",
       "enlace": "https://web.ua.es/es/aula-ciencia-tecnologia/actividades-2026-2027/competencia-y-oligopolios.-que-pasa-con-mi-factura-de-la-luz.html"
+    },
+    {
+      "id": "maca-rojo-cadmio-bell-hooks-1119",
+      "fecha": "2026-11-19",
+      "hora": "18:00",
+      "titulo": "Club de lectura Rojo Cadmio: «Pensar el arte», de bell hooks, con Andrea Barcia, con inscripción previa",
+      "seccion": "charlas",
+      "lugar": "Biblioteca del MACA",
+      "ciudad": "Alicante",
+      "precio": "gratis",
+      "enlace": "https://www.eventbrite.es/e/2003809627537"
     },
     {
       "id": "ua-poeta-perdido-ny-1119",
@@ -2214,6 +1532,15 @@
       "ciudad": "Alicante",
       "entradas": "venta",
       "enlace": "https://ivc.gva.es/es/ivc/agenda-ivc/la-corporacio-arn"
+    },
+    {
+      "id": "tp-concierto-ano-nuevo-0101",
+      "fecha": "2027-01-01",
+      "titulo": "Gran concierto de Año Nuevo, Fuoco European Orquesta",
+      "seccion": "musica",
+      "lugar": "Teatro Principal",
+      "ciudad": "Alicante",
+      "enlace": "https://www.teatroprincipaldealicante.com/en/programacion/septiembre-2026-febrero-2027/"
     }
   ]
 }
