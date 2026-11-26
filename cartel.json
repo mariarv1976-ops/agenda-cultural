@@ -1,62 +1,6 @@
 {
-  "actualizado": "2026-11-01",
+  "actualizado": "2026-11-26",
   "eventos": [
-    {
-      "id": "palacio-recodos-eda",
-      "inicio": "2026-10-05",
-      "fin": "2026-11-07",
-      "titulo": "«Los recodos de Eda», de la Asociación Espejo de Alicante",
-      "seccion": "exposiciones",
-      "etiquetas": [
-        "foto"
-      ],
-      "lugar": "Palacio Provincial de la Diputación",
-      "ciudad": "Alicante",
-      "enlace": "https://agendacultural.diputacionalicante.es/event/exposicion-los-recodos-de-eda-de-la-asociacion-espejo-de-alicante/"
-    },
-    {
-      "id": "elche-mercado-medieval",
-      "inicio": "2026-11-05",
-      "fin": "2026-11-08",
-      "titulo": "Mercado Medieval del Festival Medieval d'Elx",
-      "seccion": "fiestas",
-      "lugar": "Centro histórico (Plaza de Baix, calles adyacentes y Glorieta)",
-      "ciudad": "Elche",
-      "enlace": "https://festivalmedieval.com/programacion/"
-    },
-    {
-      "id": "ceb-expo-zapateando",
-      "inicio": "2026-10-22",
-      "fin": "2026-11-15",
-      "titulo": "«Zapateando». Fondos del Museo del Calzado de Elda",
-      "seccion": "exposiciones",
-      "etiquetas": [],
-      "lugar": "Museo de Aguas de Alicante (Pozos de Garrigós)",
-      "ciudad": "Alicante",
-      "precio": "gratis",
-      "enlace": "https://www.alicante.es/es/contenidos/cultura-barrios-octubre-diciembre-2026"
-    },
-    {
-      "id": "mostra-valencia-2026",
-      "inicio": "2026-11-03",
-      "fin": "2026-11-15",
-      "titulo": "41ª Mostra de València. Cinema del Mediterrani",
-      "seccion": "cine",
-      "lugar": "Cines Babel, La Filmoteca, Palau de la Música y Cines ABC Park",
-      "ciudad": "Valencia",
-      "precio": "2,50€ (reducida 1,50€)",
-      "enlace": "https://www.visitvalencia.com/agenda-valencia/mostra-de-valencia-2026-el-mejor-cine-del-mediterraneo"
-    },
-    {
-      "id": "nau-botanica-domestica",
-      "inicio": "2026-09-17",
-      "fin": "2026-11-22",
-      "titulo": "«Botánica doméstica / Herbario nuovo»",
-      "seccion": "exposiciones",
-      "lugar": "Centre Cultural La Nau",
-      "ciudad": "Valencia",
-      "enlace": "https://www.uv.es/uvweb/cultura/es/lista-actividad/botanica-domestica-/-herbario-nuovo-div-proyecto-mitocondria-maria-angeles-vila-alicia-herrero-/div-1285871673078/Activitat.html?id=1286460200863"
-    },
     {
       "id": "fm-flamenco-expo-foto",
       "inicio": "2026-10-24",
@@ -121,6 +65,17 @@
       "enlace": "https://mua.ua.es/pagina.php?opc=3&lang=1&id=497"
     },
     {
+      "id": "mua-chen-xiaoqi-silencio",
+      "inicio": "2026-11-06",
+      "fin": "2026-12-15",
+      "titulo": "«Silencio y resonancia. El paisaje interior de la tinta contemporánea», de Chen Xiaoqi",
+      "seccion": "exposiciones",
+      "lugar": "MUA, Museo de la Universidad de Alicante",
+      "ciudad": "San Vicente del Raspeig",
+      "precio": "gratis",
+      "enlace": "https://agenda.veu.ua.es/agenda?idioma=es"
+    },
+    {
       "id": "sede-centenario-rabal",
       "inicio": "2026-10-29",
       "fin": "2026-12-16",
@@ -139,6 +94,30 @@
       "lugar": "Sede Universitaria Ciudad de Alicante",
       "ciudad": "Alicante",
       "enlace": "https://web.ua.es/es/sedealicante/programa-de-actividades/2026-2027/exposiciones/mentira-contra-verdad.-pepe-calvo.html"
+    },
+    {
+      "id": "ua-somni-balines-benissa",
+      "inicio": "2026-10-30",
+      "fin": "2026-12-18",
+      "titulo": "«Un somni balinès», fotografía y pieza audiovisual de Carmen Álvarez",
+      "seccion": "exposiciones",
+      "etiquetas": [
+        "foto"
+      ],
+      "lugar": "Sede Universitaria de La Marina",
+      "ciudad": "Benissa",
+      "enlace": "https://agenda.veu.ua.es/agenda?idioma=es"
+    },
+    {
+      "id": "nau-almela-vives",
+      "inicio": "2026-10-07",
+      "fin": "2027-01-03",
+      "titulo": "«Francesc Almela i Vives. Un altre intel·lectual oblidat»",
+      "seccion": "exposiciones",
+      "lugar": "Centre Cultural La Nau",
+      "ciudad": "Valencia",
+      "precio": "gratis",
+      "enlace": "https://www.uv.es/uvweb/cultura/ca/llista-activitat/francesc-almela-vives-div-altre-intel-lectual-oblidat-/div--1285871673078/Activitat.html?id=1286492807687"
     },
     {
       "id": "ceb-maraton-fotografico",
@@ -194,6 +173,30 @@
       "enlace": "https://www.uv.es/uvweb/cultura/es/lista-actividad/arte-dolor-compromiso-/br-div-mujeres-coleccion-martinez-guerricabeitia-/div-1285871673078/Activitat.html?id=1286439281599"
     },
     {
+      "id": "ua-chorlitejos-torrevieja",
+      "inicio": "2026-11-19",
+      "fin": "2027-01-11",
+      "titulo": "«Chorlitejos patinegros: una especie entre las cuerdas»",
+      "seccion": "exposiciones",
+      "lugar": "Sede Universitaria de Torrevieja",
+      "ciudad": "Torrevieja",
+      "enlace": "https://agenda.veu.ua.es/agenda?idioma=es"
+    },
+    {
+      "id": "sede-habitantes-bua-2",
+      "inicio": "2026-12-01",
+      "fin": "2027-01-13",
+      "titulo": "«Habitantes (BUA) II», fotografías de la Asociación ELUA",
+      "seccion": "exposiciones",
+      "etiquetas": [
+        "foto"
+      ],
+      "lugar": "Fachada de la Sede Universitaria Ciudad de Alicante",
+      "ciudad": "Alicante",
+      "precio": "gratis",
+      "enlace": "https://web.ua.es/es/sedealicante/boletin-semanal/2026-2027/boletin-quincenal-del-23-de-noviembre-al-5-de-diciembre-de-2026.html"
+    },
+    {
       "id": "cigarreras-sube-hervas",
       "inicio": "2026-09-26",
       "fin": "2027-01-23",
@@ -204,9 +207,52 @@
       "ciudad": "Alicante"
     },
     {
-      "id": "nau-mapas-del-silencio",
-      "inicio": "2026-12-03",
+      "id": "mua-dionisio-gazquez",
+      "inicio": "2026-11-13",
+      "fin": "2027-01-31",
+      "titulo": "«Dionisio Gázquez. 50 años de creación artística. Abstracción (1973-2023)»",
+      "seccion": "exposiciones",
+      "lugar": "MUA, Museo de la Universidad de Alicante",
+      "ciudad": "San Vicente del Raspeig",
+      "precio": "gratis",
+      "enlace": "https://agenda.veu.ua.es/agenda?idioma=es"
+    },
+    {
+      "id": "nau-revolucio-drets-humans",
+      "inicio": "2026-10-05",
+      "fin": "2027-01-31",
+      "titulo": "«La revolució dels drets humans. Il·lustracions per la igualtat, la dignitat i la llibertat»",
+      "seccion": "exposiciones",
+      "lugar": "Centre Cultural La Nau",
+      "ciudad": "Valencia",
+      "precio": "gratis",
+      "enlace": "https://www.uv.es/uvweb/cultura/ca/llista-activitat/revolucio-drets-humans-div-il-lustracions-igualtat-dignitat-llibertat-/div-1285871673078/Activitat.html?id=1286497177579"
+    },
+    {
+      "id": "ivam-saga-pinazo",
+      "inicio": "2026-03-03",
       "fin": "2027-02-07",
+      "titulo": "«El aura de una saga moderna: Ignacio, José y Marisa Pinazo» (Colección IVAM)",
+      "seccion": "exposiciones",
+      "lugar": "IVAM Centre Julio González",
+      "ciudad": "Valencia",
+      "enlace": "https://ivam.es/es/exposiciones/"
+    },
+    {
+      "id": "nau-dissenyar-interiors",
+      "inicio": "2026-10-14",
+      "fin": "2027-02-14",
+      "titulo": "«Dissenyar interiors: acollir, assignar, distingir i excloure». Fons de l'interiorisme a l'Arxiu Valencià del Disseny",
+      "seccion": "exposiciones",
+      "lugar": "Centre Cultural La Nau",
+      "ciudad": "Valencia",
+      "precio": "gratis",
+      "enlace": "https://www.uv.es/uvweb/cultura/ca/llista-activitat/dissenyar-interiors-div-acollir-assignar-distingir-excloure-/br-fons-interiorisme-arxiu-valencia-disseny-/div-1285871673078/Activitat.html?id=1286491871778"
+    },
+    {
+      "id": "nau-mapas-del-silencio",
+      "inicio": "2026-12-10",
+      "fin": "2027-02-21",
       "titulo": "«Varios mapas del silencio. Pérez Contel, Isadora Duncan, Vicente Talens y tantos otros»",
       "seccion": "exposiciones",
       "lugar": "Centre Cultural La Nau",
@@ -214,14 +260,14 @@
       "enlace": "https://www.uv.es/uvweb/cultura/es/lista-actividad/varios-mapas-del-silencio-div-perez-contel-isadora-duncan-vicente-talens-tantos-otros-/div-1285871673078/Activitat.html?id=1286501443050"
     },
     {
-      "id": "nau-pre-textos-50",
-      "inicio": "2026-12-17",
-      "fin": "2027-04-04",
-      "titulo": "«Un erizo, tres juncos, dos rocas. 50 años de la Editorial Pre-Textos»",
+      "id": "ivam-mujer-julio-gonzalez",
+      "inicio": "2026-03-27",
+      "fin": "2027-02-28",
+      "titulo": "«La mujer en la obra de Julio González» (Colección IVAM)",
       "seccion": "exposiciones",
-      "lugar": "Centre Cultural La Nau",
+      "lugar": "IVAM Centre Julio González",
       "ciudad": "Valencia",
-      "enlace": "https://www.uv.es/uvweb/cultura/es/lista-actividad/erizo-tres-juncos-dos-rocas-div-50-anos-editorial-pre-textos-/div-1285871673078/Activitat.html?id=1286474145880"
+      "enlace": "https://ivam.es/es/exposiciones/"
     },
     {
       "id": "nau-obertament-25-anys",
@@ -237,10 +283,20 @@
       "enlace": "https://www.uv.es/uvweb/cultura/es/lista-actividad/fotografia-activismo-creatividad-salud-mental-div-primeros-25-anos-del-col-lectiu-obertament-/div-1285871673078/Activitat.html?id=1286497105646"
     },
     {
+      "id": "nau-pre-textos-50",
+      "inicio": "2026-12-17",
+      "fin": "2027-04-04",
+      "titulo": "«Un erizo, tres juncos, dos rocas. 50 años de la Editorial Pre-Textos»",
+      "seccion": "exposiciones",
+      "lugar": "Centre Cultural La Nau",
+      "ciudad": "Valencia",
+      "enlace": "https://www.uv.es/uvweb/cultura/es/lista-actividad/erizo-tres-juncos-dos-rocas-div-50-anos-editorial-pre-textos-/div-1285871673078/Activitat.html?id=1286474145880"
+    },
+    {
       "id": "ivam-joana-vasconcelos",
       "inicio": "2026-12-15",
       "fin": "2027-04-05",
-      "titulo": "«Joana Vasconcelos»",
+      "titulo": "«Joana Vasconcelos. Floración»",
       "seccion": "exposiciones",
       "lugar": "IVAM Centre Julio González",
       "ciudad": "Valencia",
